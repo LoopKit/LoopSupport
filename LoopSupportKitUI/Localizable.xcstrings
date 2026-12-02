@@ -951,6 +951,12 @@
     "Preparing Report…" : {
       "comment" : "Shown while the diagnostic report is generated",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Préparation du rapport…"
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -974,6 +980,12 @@
     "Private. Describe the problem and attach screenshots and a diagnostic report. Only the LoopKit development team can see it." : {
       "comment" : "Report a problem option detail: submit an issue report to the developers",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privé. Décrivez le problème et joignez des captures d'écran ainsi qu'un rapport de diagnostic. Seule l'équipe de développement de LoopKit pourra y accéder."
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -997,6 +1009,12 @@
     "Public. For bugs you can describe without any personal or health data." : {
       "comment" : "Report a problem option detail: open the public GitHub issues page",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Public. Pour les bugs que vous pouvez décrire sans fournir de données personnelles ou de santé."
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1020,6 +1038,12 @@
     "Report a Problem" : {
       "comment" : "The title text for the report a problem menu item\nTitle of the report a problem screen",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signaler un problème"
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1043,6 +1067,12 @@
     "Report Submitted" : {
       "comment" : "Title of the alert after an issue report was submitted",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rapport envoyé"
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1066,6 +1096,12 @@
     "Reports go to the LoopKit development team and are visible only to them. Your IP address is used only to limit how often reports can be sent and is never stored." : {
       "comment" : "Privacy footer for issue reports",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les rapports sont transmis à l'équipe de développement de LoopKit et ne sont visibles que par elle. Votre adresse IP sert uniquement à limiter la fréquence d'envoi des rapports et n'est jamais enregistrée."
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1089,6 +1125,12 @@
     "Send to Developers" : {
       "comment" : "Title of the issue report screen",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Envoyer aux développeurs"
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1112,6 +1154,12 @@
     "Send to the Loop Developers" : {
       "comment" : "Report a problem option: submit an issue report to the developers",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Envoyer aux développeurs de Loop"
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1135,6 +1183,12 @@
     "Share" : {
       "comment" : "Button to share the diagnostic report",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Partager"
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1158,6 +1212,12 @@
     "Share a Diagnostic Report" : {
       "comment" : "Report a problem option: share the diagnostic report yourself",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Partager un rapport de diagnostic"
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1412,6 +1472,12 @@
     "Submit" : {
       "comment" : "Button to submit an issue report to the developers",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Envoyer"
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1435,6 +1501,12 @@
     "Submit Anonymously" : {
       "comment" : "Toggle for submitting an issue report without contact details",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Envoyer de manière anonyme"
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1542,6 +1614,12 @@
     "Thank you. Your report ID is %1$@. Mention it if you discuss the problem on Zulip or GitHub." : {
       "comment" : "Message after an issue report was sent (1: report ID)",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Merci. Votre identifiant de rapport est : %1$@ Mentionnez-le si vous abordez le problème sur Zulip ou GitHub."
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1565,6 +1643,12 @@
     "The report is too large. Try fewer or smaller screenshots." : {
       "comment" : "Issue report error when the upload is too large",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le rapport est trop volumineux. Essayez de réduire le nombre ou la taille des captures d'écran."
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1588,6 +1672,12 @@
     "The report won't include your name, contact details or anything else that identifies you." : {
       "comment" : "Footer for an anonymous issue report",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le rapport ne mentionnera ni votre nom, ni vos coordonnées, ni aucun autre élément permettant de vous identifier."
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1611,6 +1701,12 @@
     "The server couldn't accept the report (%1$d %2$@)." : {
       "comment" : "Issue report error with HTTP status (1) and reason (2)",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le serveur n'a pas pu accepter le rapport (%1$d %2$@)."
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1634,6 +1730,12 @@
     "The server sent an unexpected response." : {
       "comment" : "Issue report error for an unreadable response",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le serveur a envoyé une réponse inattendue."
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1657,6 +1759,12 @@
     "Title (optional)" : {
       "comment" : "Placeholder for the issue report title",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titre (facultatif)"
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1680,6 +1788,12 @@
     "Too many reports have been sent from this network recently. Please try again later." : {
       "comment" : "Issue report error when rate limited",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trop de rapports ont été envoyés depuis ce réseau récemment. Veuillez réessayer plus tard."
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1703,6 +1817,12 @@
     "Try Again" : {
       "comment" : "Button to retry sending an issue report",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réessayer"
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1726,6 +1846,12 @@
     "Unable to Submit Report" : {
       "comment" : "Title of the alert when an issue report fails",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d'envoyer le rapport"
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1749,6 +1875,12 @@
     "Up to %1$d screenshots or photos." : {
       "comment" : "Footer for issue report screenshots (1: limit)",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jusqu'à %1$d captures d'écran ou photos."
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1855,6 +1987,12 @@
     "View Diagnostic Report" : {
       "comment" : "Button to view the diagnostic report attached to an issue report",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Consulter le rapport de diagnostic"
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1878,6 +2016,12 @@
     "View the report, then save it or send it to someone helping you, for example on Zulip or Facebook. It contains health data such as glucose, insulin, carbs and your therapy settings." : {
       "comment" : "Report a problem option detail: share the diagnostic report yourself",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Consultez le rapport, puis enregistrez-le ou partagez-le avec une personne qui vous aide, par exemple sur Zulip ou Facebook. Il contient des données de santé telles que votre glycémie, votre taux d'insuline, votre consommation de glucides et les paramètres de votre traitement."
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1978,6 +2122,12 @@
     "Zulip Name" : {
       "comment" : "Issue report contact Zulip placeholder",
       "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nom sur Zulip"
+          }
+        },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
