@@ -977,6 +977,9 @@
         }
       }
     },
+    "Privacy and Usage Analytics" : {
+      "comment" : "Subtitle for the Usage Data Sharing settings row"
+    },
     "Private. Describe the problem and attach screenshots and a diagnostic report. Only the LoopKit development team can see it." : {
       "comment" : "Report a problem option detail: submit an issue report to the developers",
       "localizations" : {

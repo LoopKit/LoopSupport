@@ -33,7 +33,24 @@ public struct UsageDataPrivacyPreferenceMenuItem: View {
     }
 
     public var body: some View {
-        NavigationLink(LocalizedString("Usage Data Sharing", comment: "Navigation Link Title for Usage Data Sharing"), destination: destination)
+        NavigationLink(destination: destination) {
+            HStack(spacing: 15) {
+                Image(systemName: "hand.raised")
+                    .resizable()
+                    .aspectRatio(contentMode: .fit)
+                    .fontWeight(.semibold)
+                    .foregroundColor(Color("therapySettings"))
+                    .frame(width: 30, height: 30)
+                    .frame(width: 60, height: 60)
+                    .accessibilityHidden(true)
+                VStack(alignment: .leading) {
+                    Text(LocalizedString("Usage Data Sharing", comment: "Navigation Link Title for Usage Data Sharing"))
+                        .foregroundColor(.primary)
+                    DescriptiveText(label: LocalizedString("Privacy and Usage Analytics", comment: "Subtitle for the Usage Data Sharing settings row"))
+                }
+            }
+            .padding(.vertical, 10)
+        }
     }
 }
 
